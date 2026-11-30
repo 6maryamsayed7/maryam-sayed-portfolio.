@@ -45,7 +45,7 @@ body{background-color:#0c0b0a;color:#e9dcc4;font-family:Arial,sans-serif}
 
 .ms-portrait-ring{position:absolute;top:-12%;left:-8%;right:-8%;bottom:-12%;border-radius:50%;background-image:radial-gradient(circle at 50% 50%, rgba(232,100,44,.22) 0%, rgba(201,180,138,.08) 40%, rgba(12,11,10,0) 68%)}
 
-.ms-portrait-img{position:relative;aspect-ratio:1.329;background-image:url("portrait-camera.png");background-size:124.17% auto;background-position:86.31% 32.17%;background-repeat:no-repeat;filter:drop-shadow(0 28px 36px rgba(0,0,0,.65))}
+.ms-portrait-img{position:relative;aspect-ratio:1.329;background-image:url("https://cdn.prod.website-files.com/6ad976476c725192dadd0ea7/6b0c31d91adc137b6eda84ff_PORTFOLIO%20DP.png");background-size:124.17% auto;background-position:86.31% 32.17%;background-repeat:no-repeat;filter:drop-shadow(0 28px 36px rgba(0,0,0,.65))}
 
 .ms-portrait-sticker{position:absolute;left:2%;bottom:4%;background-color:#e8642c;color:#0c0b0a;font-weight:700;font-size:22px;letter-spacing:-.04em;padding:8px 16px;transform:rotate(-7deg);filter:url(#chalk-s)}
 
@@ -155,17 +155,17 @@ body{background-color:#0c0b0a;color:#e9dcc4;font-family:Arial,sans-serif}
 
 .pj-card-cta{align-self:flex-start;display:inline-block;font-size:13px;letter-spacing:.06em;color:#e9dcc4;padding-bottom:4px;border-bottom:1px solid #c9b48a}
 
-.c-cover-jheel{width:100%;aspect-ratio:1.3333;background-image:url("jheel-noor-board.png");background-size:502.46% auto;background-position:10.92% 34.48%;background-repeat:no-repeat;transition:transform .8s ease}
+.c-cover-jheel{width:100%;aspect-ratio:1.3333;background-image:url("https://cdn.prod.website-files.com/6ad976476c725192dadd0ea7/6b0877bc863d60497e36c2b1_project-jheel-noor.png");background-size:502.46% auto;background-position:10.92% 34.48%;background-repeat:no-repeat;transition:transform .8s ease}
 
-.c-cover-novel{width:100%;aspect-ratio:1.3333;background-image:url("graphic-novel-board.png");background-size:224.01% auto;background-position:3.03% 1.08%;background-repeat:no-repeat;transition:transform .8s ease}
+.c-cover-novel{width:100%;aspect-ratio:1.3333;background-image:url("https://cdn.prod.website-files.com/6ad976476c725192dadd0ea7/6b0877da0a487ecc5223567e_novel-a.png");background-size:224.01% auto;background-position:3.03% 1.08%;background-repeat:no-repeat;transition:transform .8s ease}
 
-.c-cover-visitor{width:100%;aspect-ratio:1.3333;background-image:url("the-visitor-board.png");background-size:229.76% auto;background-position:97.10% 2.76%;background-repeat:no-repeat;transition:transform .8s ease}
+.c-cover-visitor{width:100%;aspect-ratio:1.3333;background-image:url("https://cdn.prod.website-files.com/6ad976476c725192dadd0ea7/6b087814c852d25816d6e6a1_visitor-a.png");background-size:229.76% auto;background-position:97.10% 2.76%;background-repeat:no-repeat;transition:transform .8s ease}
 
 .pj-diptych{display:flex;width:100%;aspect-ratio:1.3333}
 
-.c-cover-paint-horse{width:50%;height:100%;border-right:1px solid #14120f;background-image:url("paintings-board.png");background-size:698.23% auto;background-position:54.79% 5.25%;background-repeat:no-repeat}
+.c-cover-paint-horse{width:50%;height:100%;border-right:1px solid #14120f;background-image:url("https://cdn.prod.website-files.com/6ad976476c725192dadd0ea7/6b0877c9e04850d01d17f74f_project-paintings-sketches.png");background-size:698.23% auto;background-position:54.79% 5.25%;background-repeat:no-repeat}
 
-.c-cover-paint-fish{width:50%;height:100%;background-image:url("paintings-board.png");background-size:698.23% auto;background-position:86.77% 5.25%;background-repeat:no-repeat}
+.c-cover-paint-fish{width:50%;height:100%;background-image:url("https://cdn.prod.website-files.com/6ad976476c725192dadd0ea7/6b0877c9e04850d01d17f74f_project-paintings-sketches.png");background-size:698.23% auto;background-position:86.77% 5.25%;background-repeat:no-repeat}
 
 .ms-contact{display:block;padding:120px 64px 40px;max-width:1408px;margin-left:auto;margin-right:auto}
 
@@ -181,7 +181,7 @@ body{background-color:#0c0b0a;color:#e9dcc4;font-family:Arial,sans-serif}
 
 .ms-contact-mail{display:inline-block;font-family:Arial,sans-serif;font-weight:700;font-size:30px;letter-spacing:-.04em;color:#d9cbb0;border-bottom:1px solid rgba(201,180,138,.6);padding-bottom:4px;text-decoration:none;filter:url(#chalk-s)}
 
-.ms-contact-photo{aspect-ratio:1.3333;background-image:url("beach-photo.jpg");background-size:200.4% auto;background-position:28.8% 92%;background-repeat:no-repeat;border:1px solid rgba(201,180,138,.25)}
+.ms-contact-photo{aspect-ratio:1.3333;background-image:url("https://cdn.prod.website-files.com/6ad976476c725192dadd0ea7/6b0877b64b1202a46f5ff7c3_hero-section.jpeg");background-size:200.4% auto;background-position:28.8% 92%;background-repeat:no-repeat;border:1px solid rgba(201,180,138,.25)}
 
 .ms-insta{display:inline-block;margin-top:18px;font-family:Arial,sans-serif;font-weight:700;font-size:32px;letter-spacing:-.05em;color:#f1e6d0;text-decoration:none;filter:url(#chalk-s);transition:opacity .3s ease}
 
